@@ -42,3 +42,8 @@ The Power BI dashboard has five pages:
 ## Data Source
 
 The IPL 2025 datasets used in this project were downloaded from Kaggle.
+
+## Conclusion
+
+This project helped me work with real cricket data and improve my skills in Python, SQL and Power BI. It gave me practical experience in cleaning data, analysing performance and presenting findings through an interactive dashboard.
+
