@@ -29,3 +29,13 @@ The project uses IPL 2025 data covering match details, ball-by-ball records, Ora
 - Mumbai Indians had the best team bowling economy.
 - Sai Sudharsan scored the most runs, while Prasidh Krishna took the most wickets.
 
+## Dashboard Preview
+
+The Power BI dashboard has five pages:
+
+- [IPL Overview](Screenshots/IPL_Overview.png)
+- [Batting Analysis](Screenshots/Batting_Analysis.png)
+- [Bowling Analysis](Screenshots/Bowling_Analysis.png)
+- [Season Analysis](Screenshots/Season_Analysis.png)
+- [Match Analysis](Screenshots/Match_Analysis.png)
+
