@@ -39,3 +39,6 @@ The Power BI dashboard has five pages:
 - [Season Analysis](Screenshots/Season_Analysis.png)
 - [Match Analysis](Screenshots/Match_Analysis.png)
 
+## Data Source
+
+The IPL 2025 datasets used in this project were downloaded from Kaggle.
